@@ -1,0 +1,23 @@
+av2/encoder/encoder.c
+  s_8181cf476bcbe2::t_035a623f3a87ff 4325
+  s_8181cf476bcbe2::t_3db593381cf460 3221-3297
+  s_8181cf476bcbe2::t_7ea7ecfe8867d8 4326
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "c2ce20bb85f18fef8cff6eee228ae2de0b632d3b",
+  "prompts": {},
+  "sessions": {
+    "s_8181cf476bcbe2": {
+      "agent_id": {
+        "tool": "trae",
+        "id": "69e87c93c75b8d5814e86bf1",
+        "model": "gpt-5.5__dev"
+      },
+      "human_author": "xueyi <xueyi.01.bytedance.com>"
+    }
+  },
+  "attestation_metadata": {},
+  "remote_transcripts": {}
+}
